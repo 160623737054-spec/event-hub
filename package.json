@@ -1,0 +1,15 @@
+
+{
+  "name": "event-hub",
+  "version": "1.0.0",
+  "description": "A secure event management application with user registration and data validation.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "express-rate-limit": "^7.5.0"
+  }
+}
